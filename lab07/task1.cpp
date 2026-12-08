@@ -12,7 +12,8 @@ int main() {
     if (n == 0) {
         std::cout << "ERROR: N == 0";
         return;
-    } else if (n > 20) {
+    }
+    else if (n > 20) {
         std::cout << "ERROR: N > 20";
         return;
     }
